@@ -1,0 +1,64 @@
+Colony 1.1 — DesignSpace, witness relation, frozen k=5
+2026-09-16. Cohort Colony-BGC-DOXY-2026-09-16-v1 (new split; original 121-WMO list NOT_FOUND). Engine tests 17/17. SMD
+raw-max anchors exact. No detector added. Guild/CPC/Brigade not transplanted.
+
+Four predeclared objects — TEST once
+
+      object                        sensors                                       TEST LSO                 oracle capture
+
+      4×DOXY incumbent              50, 150, 500, 1000                            26.563                   yes (k=4 space)
+
+      fifth add to incumbent        + DOXY@25                                     18.952                   —
+
+      unrestricted DOXY k=5         25, 50, 150, 500, 1000                        18.952                   yes
+
+      mixed k=5 DESIGN              4×DOXY + TEMP@100                             18.279                   yes
+
+      mixed k=5 TEST oracle         same set                                      18.279                   peek; not deployable
+
+
+Remaining mixed headroom after DESIGN freeze: 0. Gain vs k=4: +7.611 (DOXY@25) / +8.284 (TEMP@100). Adding 750 dbar still
+raises DESIGN error to 95.55.
+
+Conditioning — diagnostic, not a selector
+
+      design                                             rank            null                κ                    σ_min
+
+      4×DOXY                                             4               2                   2.91                 0.344
+
+      5×DOXY                                             5               1                   2.92                 0.343
+
+      mixed 4×DOXY+TEMP@100                              5               1                   141.4                0.00408
+
+
+Mixed is 0.67 µmol kg■¹ better and fifty times more ill-conditioned. That is why 18.279 is not promoted. Temperature helps predict the
+oxygen complement; it does not make the latent solve well-conditioned.
+
+Stability / shift
+
+Leave-one-DESIGN-float-out: k=4 recovers incumbent 22/24 (0.917); DOXY k=5 recovers {25,50,150,500,1000} 24/24. TEST vs FIT
+DOXY mean ■■ shift 27.58 µmol kg■¹ — transfer happened across a measured shift, not an identical population.
+
+Witness rule
+
+B is justified iff LSO(A ∪ B) < LSO(A). Voting is not implied. SMD any-two / majority already lost to raw |z| max under the localisation
+protocol. Quorum is not the ensemble.
+
+SMD parallel metric
+
+    observer                                        TUNE                                         TEST
+
+    raw |z| max                                     0.7859008809273144                           0.6849629775896539
+
+    LOO-PCA(2)                                      0.6819402239816031                           0.6484448226089656
+
+
+Localisation diagnostic only. Fusion / POT / e-values locked. Continuous LOO-PCA 0.7025 is a different observer+protocol object — do
+not collapse the two SMD numbers.
+
+Not claimed / still open
+
+Not claimed: original 121 recovered; T observes DOXY; mixed k=5 is the robust design; detection SOTA; Guild engine verified; Novelty
+hard-tier closed. Open: cost model, admissible B&B bound, TEST uncertainty, fault_tolerance(S), intermittent/load/Ghost witnesses,
+PH/NITRATE with contrast=0.
+
